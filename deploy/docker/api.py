@@ -357,8 +357,8 @@ async def create_new_task(
         "status": TaskStatus.PROCESSING,
         "url": decoded_url,
         "_links": {
-            "self": {"href": f"{base_url}/llm/{task_id}"},
-            "status": {"href": f"{base_url}/llm/{task_id}"}
+            "self": {"href": f"{base_url}/llm/job/{task_id}"},
+            "status": {"href": f"{base_url}/llm/job/{task_id}"}
         }
     })
 
@@ -370,8 +370,8 @@ def create_task_response(task: dict, task_id: str, base_url: str) -> dict:
         "created_at": task["created_at"],
         "url": task["url"],
         "_links": {
-            "self": {"href": f"{base_url}/llm/{task_id}"},
-            "refresh": {"href": f"{base_url}/llm/{task_id}"}
+            "self": {"href": f"{base_url}llm/job/{task_id}"},
+            "refresh": {"href": f"{base_url}llm/job/{task_id}"}
         }
     }
 
